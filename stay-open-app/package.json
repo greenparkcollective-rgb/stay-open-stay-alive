@@ -1,0 +1,13 @@
+{
+  "name": "stay-open-stay-alive",
+  "version": "1.0.0",
+  "description": "Rally action tool for Ontario Supervised Consumption Sites",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.7.0"
+  }
+}
